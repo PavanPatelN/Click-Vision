@@ -1,0 +1,14 @@
+# Minimal requirements for the spoorthiclick project
+# NOTE: For GPU-enabled PyTorch installs on Windows, follow the official PyTorch install selector at https://pytorch.org/get-started/locally/ to pick the right CUDA build.
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+numpy>=1.24
+opencv-python>=4.7
+Pillow>=9.5
+flask>=2.2
+tqdm>=4.65
+pygame>=2.1
+
+# Optional / likely not required but useful
+# - If you use specific YOLOv5 code instead of ultralytics YOLOv8, add: git+https://github.com/ultralytics/yolov5.git
